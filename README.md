@@ -1,9 +1,7 @@
 # ML Learning Journey
 
-I am a Computer Science student learning AI and Machine Learning.
+I am a CS student learning AI and ML. This repo is where I practice with small examples as I learn.
 
-## Practice Projects
-
-- **intro-to-ml.py** — A tiny linear regression from scratch that predicts an exam score from hours studied, using plain Python lists.
-- **knn-from-scratch.py** — A tiny k-nearest-neighbors classifier from scratch that predicts the class of a new point by a majority vote of its nearest neighbours, using plain Python lists.
-- **logistic-regression.py** — A tiny logistic regression from scratch that predicts whether a student passes an exam, using the sigmoid function and gradient descent with plain Python lists and the math module only.
+- **intro-to-ml.py** — I tried linear regression with a few small numbers to guess an exam score from hours studied.
+- **knn-from-scratch.py** — I built a small k-nearest neighbours classifier to guess the class of a new point.
+- **logistic-regression.py** — I tried logistic regression to guess if a student passes or not.
