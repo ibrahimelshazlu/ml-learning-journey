@@ -32,3 +32,22 @@ def predict(train_points, train_labels, new_point, k=3):
 
     # The label with the most votes is my guess.
     return max(votes, key=votes.get)
+
+
+# Small example data. Each point has two numbers, and a label of 0 or 1.
+train_points = [
+    [1, 2],
+    [2, 3],
+    [3, 3],
+    [6, 5],
+    [7, 7],
+    [8, 6],
+]
+train_labels = [0, 0, 0, 1, 1, 1]
+
+# Let me try it on a new point I have not seen before.
+new_point = [5, 5]
+prediction = predict(train_points, train_labels, new_point, k=3)
+
+print("New point:", new_point)
+print("Predicted class:", prediction)
